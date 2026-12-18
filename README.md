@@ -1,6 +1,4 @@
-Cybersecurity & Pentest Student | Linux, Python & Bash Enthusiast. Documenting hands-on labs, CTFs, and security research.
-
-## 👋 Hi, I'm Youyurie
+## I'm youyurie
 
 Cybersecurity & Pentest Student | Linux, Python & Bash Enthusiast. Documenting hands-on labs, CTFs, and security research.
 
