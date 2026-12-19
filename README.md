@@ -6,7 +6,8 @@ Cybersecurity & Pentest Student | Linux, Python & Bash Enthusiast. Documenting h
 * **[DIO - Desafio Brute Force (FTP / DVWA / Password Spraying)](https://github.com)** — Prática de brute force e enumeração de credenciais em ambiente controlado.
 * **[KeyLogger](https://github.com)** — Estudo prático de captura de teclas em Python para entendimento de comportamento de malwares.
 * **[ransomware.py](https://github.com)** — Simulação educativa de criptografia de arquivos em ambiente isolado.
-
+* **[Pentest-Trainer-DIO](https://github.com)** — A.I Agent que ajuda pentesters a testar e analisar vulnerabilidades.
+  
 ### Scripts & Ferramentas
 * **[parsingHTML](https://github.com)** — Script em Shell para extração e análise de elementos HTML.
 
